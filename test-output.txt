@@ -1,0 +1,14 @@
+PS D:\ed\library-loan-testing-project> python -m unittest -v
+test_at_borrowing_limit (test_loans.BorrowingLimitTests.test_at_borrowing_limit) ... ok
+test_below_borrowing_limit (test_loans.BorrowingLimitTests.test_below_borrowing_limit) ... ok
+test_negative_number_raises_value_error (test_loans.BorrowingLimitTests.test_negative_number_raises_value_error) ... ok
+test_due_date (test_loans.DueDateTests.test_due_date) ... ok
+test_early_return (test_loans.LateReturnTests.test_early_return) ... ok
+test_late_return (test_loans.LateReturnTests.test_late_return) ... ok
+test_on_time_return (test_loans.LateReturnTests.test_on_time_return) ... ok
+test_leading_the_is_ignored (test_loans.ShelfCodeTests.test_leading_the_is_ignored) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
